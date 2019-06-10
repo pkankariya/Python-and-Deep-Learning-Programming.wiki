@@ -47,8 +47,7 @@ _**Case 2:**_
 * Product of the numbers is 25
 * Division of the numbers is 1.0
 
-
-[Arithmetic operations performed on user input](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/ICP1_PK/Images/Arithmetic_Operations_Result.PNG!
+[Arithmetic operations performed on user input](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/ICP1_PK/Images/Arithmetic_Operations_Result.PNG)
 
 _**Case 3:**_ 
 I love dogs.
