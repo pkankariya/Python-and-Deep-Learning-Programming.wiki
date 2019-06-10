@@ -54,6 +54,10 @@ I love dogs.
 
 [Updating word form to plural within a sentence](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/ICP1_PK/Images/Plural_Update_Result.PNG)
 
+## Demo:
+
+[Code execution demo of ICP 1](https://youtu.be/7TgxyV98AH8)
+
 ## References:
 * http://learntocodewith.me/programming/python/python-2-vs-python-3/
 * Materials provided in the class
