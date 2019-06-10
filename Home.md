@@ -1,4 +1,4 @@
 Welcome to the Python-and-Deep-Learning-Programming wiki!
 
-Contributor: Poonam Kankariya
-Class ID: 10
+* Contributor: **_Poonam Kankariya_**
+* Class ID: **_10_**
