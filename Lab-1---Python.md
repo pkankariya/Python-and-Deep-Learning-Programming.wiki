@@ -110,6 +110,10 @@ To accomplish the task of creating an airline booking reservation system:
 
 ![Functions and variables](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/Lab_Python/Question_3/Images/Functions_Instances.PNG)
 
+### Evaluation:
+
+![Displaying flight information of passenger](https://github.com/pkankariya/Python-and-Deep-Learning-Programming/blob/master/Lab_Python/Question_3/Images/booking.PNG)
+
 ## Question 4:
 
 ### Workflow:
@@ -340,6 +344,9 @@ When no more than 3 clusters are involved with a size of the data set being 40 p
 
 ## Code Execution Video:
 
+[Code explained by Poonam](https://youtu.be/abBVJy_B57U)
+
+[Code explained by Nikita Reddy](https://www.youtube.com/watch?v=OXDIfRMbV0k&feature=youtu.be)
 
 ## Conclusion:
 The lab provided an excellent means to learn and master the basics of data analysis through classification and regression using both supervised and unsupervised approaches, along with the learning associated with several features such as dictionary, list and tuples associated with strings.
