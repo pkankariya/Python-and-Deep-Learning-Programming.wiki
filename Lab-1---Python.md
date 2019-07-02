@@ -41,6 +41,8 @@ To accomplish the goal of creating a dictionary of keys and their corresponding 
   * If student name does not exist in the dictionary, append it to the same and then add its associated information of subject and score
 * Display the updated dictionary with all the student information that is available in the list of tuples to the user
 
+
+
 ### Parameters:
 List of tuples containing student information is:
 [("akash",('Physics',90)), ("gaurav",('Arts', 92)), (("anand", 14)),
@@ -186,3 +188,9 @@ The elbow method identified that 3 is the ideal number of clusters to be used to
 
 ### Discussion:
 When no more than 3 clusters are involved with a size of the data set being 40 provides the best result for the diabetes data set used.
+
+## Code Execution Video:
+
+
+## Conclusion:
+The lab provided an excellent means to learn and master the basics of data analysis through classification and regression using both supervised and unsupervised approaches, along with the learning associated with several features such as dictionary, list and tuples associated with strings.
