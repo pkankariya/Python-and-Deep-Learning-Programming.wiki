@@ -1,6 +1,6 @@
 ## Team Members:
-* Poonam Kankariya
-* Sai Bhavani Nikita Rayapareddy
+* Poonam Kankariya (Class ID: 10)
+* Sai Bhavani Nikita Rayapareddy (Class ID: 33)
 
 ## Introduction:
 The given lab assignment is associated with programming with Python. This explores the various machine and deep learning concepts of handling data in terms of classification and/or regression using supervised and unsupervised approaches.
